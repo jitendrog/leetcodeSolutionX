@@ -1,14 +1,10 @@
-
 import java.util.*;
 
 class Solution {
     public List<List<Integer>> combinationSum(
         int[] candidates, int target) {
-
         List<List<Integer>> result = new ArrayList<>();
-
-        solve(0, candidates, target,
-            new ArrayList<>(), result);
+        solve(0, candidates, target, new ArrayList<>(), result);
 
         return result;
     }
