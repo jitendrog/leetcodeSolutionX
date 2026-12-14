@@ -20,14 +20,11 @@ class Solution {
             return;
         }
 
-        // Include
         current.add(nums[index]);
         solve(index + 1, nums, current, result);
 
-        // Backtrack
         current.remove(current.size() - 1);
 
-        // Exclude
         solve(index + 1, nums, current, result);
     }
 }
