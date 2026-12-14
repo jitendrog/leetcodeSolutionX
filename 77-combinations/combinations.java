@@ -3,9 +3,7 @@ import java.util.*;
 class Solution {
     public List<List<Integer>> combine(int n, int k) {
         List<List<Integer>> result = new ArrayList<>();
-
         solve(1, n, k, new ArrayList<>(), result);
-
         return result;
     }
 
@@ -20,9 +18,7 @@ class Solution {
 
         for (int i = start; i <= n; i++) {
             current.add(i);
-
             solve(i + 1, n, k, current, result);
-
             current.remove(current.size() - 1);
         }
     }
